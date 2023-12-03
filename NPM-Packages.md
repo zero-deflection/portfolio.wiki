@@ -1,5 +1,3 @@
-<h1>NPM Packages</h1>
-
 <h3>@astrojs/check</h3>
 
 ---
